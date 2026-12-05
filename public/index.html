@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="阿来作品阅读知识库：作品导读、原文细读、生态内涵、艺术分析与研究文献。">
+<title>山林之间 · 阿来生态文学研究</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="content.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-action="skip">跳到正文</a>
+<header class="header">
+<a href="#overview" class="brand" aria-label="山林之间 首页"><span class="brand-mark" aria-hidden="true">山</span><span>山林之间<small>阿来生态文学研究</small></span></a>
+<nav class="topnav" aria-label="主要导航"><a href="#overview" data-top="overview">专题首页</a><a href="#library" data-top="read">作品阅读</a><a href="#research" data-top="research">研究文献</a><a href="#themes" data-top="themes">问题与脉络</a><a href="#notes" data-top="notes">我的笔记</a></nav>
+<div class="header-actions"><button class="search-button" data-action="search" aria-label="搜索作品与笔记"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索</span><kbd>⌘ K</kbd></button><span class="version">个人阅读知识库</span></div>
+</header>
+<div class="mobilebar"><button data-action="menu" aria-expanded="false">阅读目录</button><span>阿来《蘑菇圈》</span><button data-action="glossary">词典</button></div>
+<div class="layout">
+<aside class="sidebar" aria-label="作品学习目录"><div class="side-book"><span class="eyebrow">正在阅读</span><h2>蘑菇圈</h2><p>阿来 <span>中篇小说</span></p></div><nav id="chapter-nav"></nav><div class="side-bottom"><p>先理解故事，再走进文字。</p><button class="text-button" data-action="glossary">打开阅读小词典</button><a class="back-library" href="#library">查看全部作品</a><a class="back-library" href="#notes">我的阅读笔记</a><a class="back-library" href="#themes">问题与脉络</a><a class="back-library" href="#research">研究文献笔记</a><a class="back-library" href="#overview">回到专题首页</a></div></aside>
+<main id="main" tabindex="-1"></main>
+<aside class="reading-rail" id="reading-rail" aria-label="阅读辅助"></aside>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="search-dialog" aria-labelledby="search-title"><div class="dialog-head"><h2 id="search-title">在阅读笔记中查找</h2><button class="icon-button" data-close aria-label="关闭搜索">×</button></div><label class="sr-only" for="search-input">搜索作品、人物、问题或概念</label><input id="search-input" type="search" placeholder="搜索作品、人物、概念或研究者" autocomplete="off"><div id="search-results" class="search-results"></div></dialog>
+<dialog id="info-dialog" aria-labelledby="info-title"><div class="dialog-head"><h2 id="info-title"></h2><button class="icon-button" data-close aria-label="关闭">×</button></div><div id="info-body"></div></dialog>
+<noscript><p class="noscript">请在浏览器中启用 JavaScript，以打开阅读笔记和个人记录。</p></noscript>
+</body></html>
